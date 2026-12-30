@@ -6,7 +6,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>MUEBLERIALG SPA - Muebles a Medida de Alto Nivel</title>
     <meta name="description"
-        content="Diseño y fabricación de muebles a medida premium en Santiago, Chile. Cocinas modernas, walk-in closets, bibliotecas, quinchos y proyectos decorativos de alto nivel.">
+        content="Diseño, fabricación e instalación de muebles a medida premium en la Región Metropolitana y O'Higgins, Chile. Cocinas modernas, walk-in closets, bibliotecas, quinchos y proyectos decorativos de alto nivel.">
 
     <!-- Preload de la imagen principal (hero), candidata a LCP: AVIF liviano en móvil, srcset en computador -->
     <link rel="preload" as="image" type="image/avif" href="assets/optimizadas/hero_bg-1024w.avif"
@@ -20,7 +20,7 @@
     <meta property="og:url" content="https://mueblerialgspa.com/">
     <meta property="og:title" content="MUEBLERIALG SPA - Muebles a Medida de Alto Nivel">
     <meta property="og:description"
-        content="Diseño y fabricación de muebles a medida premium en Santiago, Chile. Cocinas modernas, walk-in closets, bibliotecas, quinchos y proyectos decorativos de alto nivel.">
+        content="Diseño, fabricación e instalación de muebles a medida premium en la Región Metropolitana y O'Higgins, Chile. Cocinas modernas, walk-in closets, bibliotecas, quinchos y proyectos decorativos de alto nivel.">
     <meta property="og:image" content="https://mueblerialgspa.com/assets/og-compartir.jpg">
     <meta property="og:image:width" content="1200">
     <meta property="og:image:height" content="630">
@@ -30,7 +30,7 @@
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:title" content="MUEBLERIALG SPA - Muebles a Medida de Alto Nivel">
     <meta name="twitter:description"
-        content="Diseño y fabricación de muebles a medida premium en Santiago, Chile.">
+        content="Diseño, fabricación e instalación de muebles a medida premium en la Región Metropolitana y O'Higgins, Chile.">
     <meta name="twitter:image" content="https://mueblerialgspa.com/assets/og-compartir.jpg">
 
     <!-- Font Awesome (CDN con versión fija, carga no bloqueante). Las fuentes de texto se alojan en assets/fuentes/ -->
@@ -134,6 +134,10 @@
             </p>
             <p class="hero-subtitle">
                 “Tu hogar merece sentirse tan especial como quienes lo habitan.”
+            </p>
+            <p class="hero-zone" style="color: var(--color-text-gray); font-size: 0.95rem; margin-bottom: 20px;">
+                <i class="fa-solid fa-location-dot" style="color: var(--color-metallic-gold);"></i>
+                Llegamos donde nos necesites en la Región Metropolitana y O'Higgins
             </p>
             <div class="hero-cta">
                 <a href="#quote-calculator" class="btn btn-gold btn-glow">Cotiza tu proyecto <i
@@ -264,9 +268,9 @@
                         personalización: cada proyecto se diseña a medida, con dedicación y precisión, para que el
                         resultado final sea único y refleje la esencia de quienes lo habitan.
                         <br><br>
-                        No tenemos límites geográficos. Si un cliente nos necesita, llegamos donde haga falta. Nuestro
-                        trabajo viaja con nosotros, porque entendemos que la calidad y la confianza no se restringen a
-                        una región.
+                        Fabricamos e instalamos en la Región Metropolitana y en la Región de O'Higgins, desde nuestro
+                        taller en San Francisco de Mostazal. Atender una zona acotada nos permite hacer la visita
+                        técnica, instalar con nuestro propio equipo y responder rápido a cada cliente.
                         <br><br>
                         <strong>En MuebleriaLG no solo fabricamos muebles: construimos experiencias, creamos soluciones
                             y entregamos tranquilidad. Nuestro objetivo es que cada cliente sienta que su proyecto está
@@ -634,6 +638,11 @@
                                         * El valor estimado NO incluye costos de traslado. Este valor se calcula y
                                         agrega en la cotización definitiva de manera posterior a la visita técnica en
                                         terreno.
+                                    </strong>
+                                    <strong
+                                        style="color: var(--color-metallic-gold); display: block; margin-top: 8px; font-size: 12px; line-height: 1.4;">
+                                        * Fabricamos e instalamos solo en la Región Metropolitana y la Región de
+                                        O'Higgins.
                                     </strong>
                                 </span>
                             </div>
@@ -1450,6 +1459,8 @@
                 }
 
                 if (waBtn) {
+                    // Pedimos la comuna para confirmar que el proyecto está en nuestra zona (RM y O'Higgins)
+                    waText += "\nMi proyecto es en la comuna de: ";
                     waBtn.href = `https://wa.me/56949388286?text=${encodeURIComponent(waText)}`;
 
                     // --- Evento Meta Pixel: cotización completada ---
@@ -1490,8 +1501,9 @@
                     <span class="section-tag green-tag">Contacto</span>
                     <h2 class="contact-title">Contacto y Ubicación</h2>
                     <p class="contact-subtitle" style="margin-left: auto; margin-right: auto; max-width: 700px;">
-                        Estamos disponibles para ayudarte con tu proyecto de cocina o mobiliario. Contáctanos
-                        directamente por los siguientes medios.
+                        Estamos disponibles para ayudarte con tu proyecto de cocina o mobiliario. Atendemos la
+                        Región Metropolitana y la Región de O'Higgins. Contáctanos directamente por los siguientes
+                        medios y cuéntanos en qué comuna es tu proyecto.
                     </p>
 
                     <!-- Botón Destacado: Agendar Reunión -->
@@ -1527,7 +1539,7 @@
                             <div class="contact-text">
                                 <h3>WhatsApp</h3>
                                 <p>+56 9 4938 8286</p>
-                                <a href="https://wa.me/56949388286?text=Hola%20MuebleríaLG%20SPA,%20quiero%20consultar%20por%20un%20proyecto%20de%20mobiliario"
+                                <a href="https://wa.me/56949388286?text=Hola%20MuebleríaLG%20SPA,%20quiero%20consultar%20por%20un%20proyecto%20de%20mobiliario.%20Mi%20proyecto%20es%20en%20la%20comuna%20de:%20"
                                     target="_blank" class="btn btn-green-premium btn-full">
                                     Enviar mensaje
                                 </a>
@@ -1835,7 +1847,7 @@
                     </div>
                     <div class="form-group">
                         <label for="meet-comuna">Comuna del proyecto</label>
-                        <input type="text" id="meet-comuna" placeholder="Ej: Puente Alto" required>
+                        <input type="text" id="meet-comuna" placeholder="Ej: Puente Alto (solo RM y O'Higgins)" required>
                     </div>
                     <div class="form-group">
                         <label for="meet-date">Fecha de Visita</label>
